@@ -134,7 +134,7 @@
         "reason": "missing_abstract",
         "model": "deepseek-flash",
         "provider": "deepseek",
-        "reviewed_at": "2026-11-16T17:36:33.699966+00:00"
+        "reviewed_at": "2026-11-23T19:35:43.931075+00:00"
       }
     },
     "e2bf4da5c9b74f8435e5e26f0f8018cbfccc3be9655375e06678d91999d57c52": {
@@ -534,6 +534,40 @@
         "methodology": "SWITCH 2.0 integrated capacity expansion and dispatch model with iterative demand-response module",
         "research_object": "Vietnam electricity system retail pricing and demand flexibility in 2050",
         "environmental_dimension": "CO2 emissions and system costs"
+      }
+    },
+    "3e31b33a6ff19c7d9e655694f0d1e105c49bc001d9d21b064c81ba5b461775c4": {
+      "paper": {
+        "doi": "10.1088/1748-9326/aec313",
+        "title": "Carbon and economic implications of promoting preventive care: A case study of Japan's community gathering place",
+        "authors": [
+          "Kira, Narumi",
+          "Ide, Kazushige",
+          "Shigetomi, Yosuke"
+        ],
+        "journal": "Environmental Research Letters",
+        "issn": "1748-9326",
+        "publisher": null,
+        "year": "2026",
+        "publication_date": "2026-11-17",
+        "abstract": "Abstract This study examines the supply-chain greenhouse gas emissions (carbon footprint) and economic impacts of preventive care policies. As a case study, we focus on community gathering places named “kayoinoba”, where older residents meet at least once a week, for group exercise and social activities as a part of the national long-term care prevention system. While preventive care is widely recognized to suppress long-term care demand, the financial and environmental impacts remain unexplored. To address this knowledge gap, this study employs an environmental input-output analysis paired with detailed operational and expenditure data obtained through interviews with 102 local organizations across nine municipalities in Japan. By quantifying the carbon footprint from preventive care activities, this study sets future scenarios based on participation rates and the subsequent reduction in the need for lower level long-term care. Findings demonstrate that net economic costs between the promotion of community gathering places and reduction in the long-term care demand are expected to decrease, and this impact will intensify over time as the population ages (339 billion Japanese yen in 2050). In addition, without rebound effects on the carbon footprint resulting from behavioral changes among older adults who have become healthier due to preventive care measures, preventive care reduces net emission within the health care system by 2.97 gCO2eq/Japanese yen. Furthermore, the study found preventive measures’ impact varies by prefecture owing to differences in of older adult numbers and certified care needs rates. Additionally, we conducted scenario analysis group with the lowest cost or carbon footprint intensity. These results suggest that each municipality can reduce the carbon footprint intensity of the health system by emulating these groups’ activities. Incorporating environmental considerations into municipal preventive care offers a pathway to achieving sustainable health systems and climate change mitigation, that is, global planetary health priorities.",
+        "url": null,
+        "oa_url": null,
+        "citation_count": null,
+        "topics": []
+      },
+      "review": {
+        "status": "completed",
+        "stage": "single",
+        "relevant": true,
+        "confidence": "high",
+        "reason": "The paper applies environmental input-output analysis to quantify supply-chain greenhouse gas emissions (carbon footprint) and economic impacts of preventive care activities and scenarios, fitting the environmental accounting of household/service expenditure and scenario-based IO applications.",
+        "model": "deepseek-flash",
+        "provider": "deepseek",
+        "reviewed_at": "2026-11-23T19:35:45.284061+00:00",
+        "methodology": "Environmental input-output analysis with interview-based operational and expenditure data, plus future scenario analysis",
+        "research_object": "Preventive care community gathering places (kayoinoba) and long-term care demand in Japan",
+        "environmental_dimension": "Supply-chain greenhouse gas emissions / carbon footprint"
       }
     }
   }
