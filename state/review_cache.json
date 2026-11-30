@@ -134,7 +134,7 @@
         "reason": "missing_abstract",
         "model": "deepseek-flash",
         "provider": "deepseek",
-        "reviewed_at": "2026-11-23T19:35:43.931075+00:00"
+        "reviewed_at": "2026-11-30T20:35:41.460729+00:00"
       }
     },
     "e2bf4da5c9b74f8435e5e26f0f8018cbfccc3be9655375e06678d91999d57c52": {
@@ -568,6 +568,42 @@
         "methodology": "Environmental input-output analysis with interview-based operational and expenditure data, plus future scenario analysis",
         "research_object": "Preventive care community gathering places (kayoinoba) and long-term care demand in Japan",
         "environmental_dimension": "Supply-chain greenhouse gas emissions / carbon footprint"
+      }
+    },
+    "c12ef831d230d8dd741862ff13f9eea02ce733a024e213b88515ef1367fb0070": {
+      "paper": {
+        "doi": "10.1021/acs.est.6c06154",
+        "title": "The Hidden Carbon Burden of Digitalization: Rebound Effects Limit Its Global Climate Mitigation Potential",
+        "authors": [
+          "Yang, Lin",
+          "Huang, Simin",
+          "Zhao, Wenhui",
+          "Meng, Jing",
+          "Zhang, Xian"
+        ],
+        "journal": "Environmental Science &amp;\nTechnology",
+        "issn": "0013-936X",
+        "publisher": null,
+        "year": "2026",
+        "publication_date": "2026-11-30",
+        "abstract": "Abstract The growing reliance on digital technologies for climate mitigation may be undermined by unaddressed energy rebound effects. We estimate a global average short-run digital rebound of 100.7% during 2001–2021 (95% conditional simulation interval: 92.4–108.9%), associated with a net carbon burden of 22.8 Gt CO2 (95% conditional simulation interval: 17.9–27.7 Gt), equivalent to 3.9% of cumulative global emissions. With rebound lock-in periods ranging from 1.1 to 29.3 years, long-term losses could be substantial, as exploratory historical-baseline scenarios project 12.2–26.1 Gt CO2 in rebound-related carbon losses across emission pathways during 2022–2050, with associated economic costs reaching US\\$17.6 trillion (90% prediction interval: US\\$11.1–24.0 trillion) under the net-zero pathway. Historical counterfactual simulations suggest that adjustments to rebound-related factors could reduce global average short-run rebound by 37.2 percentage points. Income-group analyses further suggest potential policy options, including carbon performance assessments of digital investments in high-income economies, more effective environmental regulation and low-carbon technology-oriented foreign direct investment in middle-income economies, and stronger carbon governance of digital infrastructure in upper-middle-income economies.",
+        "url": null,
+        "oa_url": null,
+        "citation_count": null,
+        "topics": []
+      },
+      "review": {
+        "status": "completed",
+        "stage": "single",
+        "relevant": true,
+        "confidence": "medium",
+        "reason": "The paper quantifies carbon rebound effects and emissions from digitalization and digital infrastructure investments, aligning with environmental accounting of capital/infrastructure formation, though the rebound-effect framing is not a direct GFCF lifecycle or IAM-MRIO scenario method.",
+        "model": "deepseek-flash",
+        "provider": "deepseek",
+        "reviewed_at": "2026-11-30T20:35:42.998010+00:00",
+        "methodology": "Historical counterfactual simulation and exploratory historical-baseline scenario analysis of digital rebound effects",
+        "research_object": "Digital technologies and digital infrastructure investments and their global carbon rebound effects",
+        "environmental_dimension": "Carbon emissions (Gt CO2) and cumulative global emissions"
       }
     }
   }
