@@ -134,7 +134,7 @@
         "reason": "missing_abstract",
         "model": "deepseek-flash",
         "provider": "deepseek",
-        "reviewed_at": "2026-12-07T21:07:02.681852+00:00"
+        "reviewed_at": "2026-12-15T04:10:37.599759+00:00"
       }
     },
     "e2bf4da5c9b74f8435e5e26f0f8018cbfccc3be9655375e06678d91999d57c52": {
@@ -604,6 +604,42 @@
         "methodology": "Historical counterfactual simulation and exploratory historical-baseline scenario analysis of digital rebound effects",
         "research_object": "Digital technologies and digital infrastructure investments and their global carbon rebound effects",
         "environmental_dimension": "Carbon emissions (Gt CO2) and cumulative global emissions"
+      }
+    },
+    "11c4a368457b0538b279858a3d7722a8c9ac788ca0047a3ada11ac4de2cb7ca7": {
+      "paper": {
+        "doi": "10.1021/acs.est.6c08935",
+        "title": "From Dry Fields to Empty Plates: Tracing Drought Exposure across European Agriculture Supply Chains",
+        "authors": [
+          "Barre, Francis I.",
+          "Gaona, Jaime",
+          "Hertwich, Edgar",
+          "Strømman, Anders",
+          "Moran, Daniel D."
+        ],
+        "journal": "Environmental Science &amp;\nTechnology",
+        "issn": "0013-936X",
+        "publisher": null,
+        "year": "2026",
+        "publication_date": "2026-12-14",
+        "abstract": "Abstract Climate change is expected to intensify the frequency and severity of droughts across Europe, jeopardizing agricultural production and food systems. As drought severity can range widely within one country, supply chain risk modelling must capture subnational production and export specialization to accurately link drought scenarios and observations with the consumers at risk. This study does that by developing a subnational (NUTS-2) version of the national Food and Agriculture Biomass Input–Output (FABIO) model. We assess how food commodities are exposed to the 2018 Northern Europe drought, tracing drought-exposed crop production (drought conditions measured by the EUMETSAT ASCAT instruments aboard the ESA MetOp satellites) through interregional trade to final demand. We show drought events can affect distant regions, as trade redistributes risk among regions. National models can significantly mask regional differences, showing artificially homogeneous drought exposure. These findings demonstrate the importance of high-resolution trade models for identifying vulnerable supply chains and informing climate adaptation strategies in European food systems.",
+        "url": null,
+        "oa_url": null,
+        "citation_count": null,
+        "topics": []
+      },
+      "review": {
+        "status": "completed",
+        "stage": "single",
+        "relevant": false,
+        "confidence": "high",
+        "reason": "The paper develops a subnational NUTS-2 FABIO input-output model to trace 2018 drought exposure through agricultural trade to final demand, which is a climate-risk supply-chain analysis rather than environmental accounting of physical capital formation or a transferable prospective IAM/MRIO scenario method.",
+        "model": "deepseek-flash",
+        "provider": "deepseek",
+        "reviewed_at": "2026-12-15T04:10:38.677515+00:00",
+        "methodology": "Subnational (NUTS-2) Food and Agriculture Biomass Input-Output (FABIO) model coupled with satellite-derived drought observations (EUMETSAT ASCAT) to trace drought-exposed crop production through interregional trade to final demand.",
+        "research_object": "European agricultural supply chains and food commodity trade flows exposed to the 2018 Northern Europe drought.",
+        "environmental_dimension": "Climate/drought exposure and supply-chain risk to food systems."
       }
     }
   }
